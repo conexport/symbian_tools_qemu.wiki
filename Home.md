@@ -20,7 +20,7 @@ Rename "libnvmemmory.so.1.0" to "libnvmemmory.so"
 Copy "qemu-system-arm" from build_dir/arm-softmmu to syborg binary folder
 Copy the "plugin" folder from symbian_tools_qemu to syborg binary folder
 Launch qemu:
-```LD_LIBRARY_PATH=. ./qemu-system-arm -M syborg.dtb -kernel syborg_001.minigui-stripped.IMG```
+`LD_LIBRARY_PATH=. ./qemu-system-arm -M syborg.dtb -kernel syborg_001.minigui-stripped.IMG`
 
 # Building on Windows
 You need msys2 installed
