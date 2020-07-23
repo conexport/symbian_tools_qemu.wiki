@@ -7,7 +7,7 @@ Fedora: `sudo dnf install zlib-devel.i686 expat-devel.i686 SDL-devel.i686 glibc-
 cd symbian_tools_qemu
 mkdir build_dir
 cd build_dir
-ln -s ../nvmemmory
+cp -r ../nvmemmory .
 ./configure --disable-kvm --cpu=i386 --target-list=arm-softmmu --with-python=/usr
 make
 cd nvmemmory
