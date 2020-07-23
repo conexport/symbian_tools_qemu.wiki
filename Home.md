@@ -1,7 +1,7 @@
 # Building on linux
-Install zlib, expat, SDL1 for i386
+Install zlib, expat, SDL1, libpng, ncruses for i386
 
-Fedora: `sudo dnf install zlib-devel.i686 expat-devel.i686 SDL-devel.i686 glibc-devel.i686 python27.i686`
+Fedora: `sudo dnf install zlib-devel.i686 expat-devel.i686 SDL-devel.i686 glibc-devel.i686 python27.i686 libpng-devel.i686 ncurses-devel.i686`
 
 ```git clone -b 0.9 https://github.com/conexport/symbian_tools_qemu
 cd symbian_tools_qemu
