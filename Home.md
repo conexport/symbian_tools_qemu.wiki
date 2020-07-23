@@ -11,7 +11,8 @@ ln -s ../nvmemmory
 ./configure --disable-kvm --cpu=i386 --target-list=arm-softmmu --with-python=/usr
 make
 cd nvmemmory
-make```
+make
+```
 
 # Running on linux
 Go to Syborg binaries (syborg.dtb etc)
